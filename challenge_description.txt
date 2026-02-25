@@ -1,0 +1,32 @@
+Practical information
+You are encouraged to solve this challenge in the best way possible that
+emphasizes your specific skill set. The goal of this challenge is to help us
+understand your level of technical insight and skills. You are encouraged to
+expand on these challenges to highlight your individual expertise and added
+value as you deem valuable.
+
+Real Estate Agency
+Introduction
+For this challenge you will be given a Google Cloud project on which to perform
+the necessary tasks. You can access this project by going to
+https://console.cloud.google.com. From here you can use the top dropdown to find
+your project. The project name is “Recruitment Sandbox”.
+Next to your Google Cloud project, you will also be granted access to a dataset on
+Google Cloud Storage. This dataset contains information about housing and will
+allow you to implement a variety of use cases. We encourage you to come up with
+your own use case related to the main business goals of a real estate agency.
+The focus of this challenge is not mainly on model performance. What we are
+looking to evaluate is how you take a business problem and can translate that into
+a valid ML use case. We are then also interested in how you implement this
+solution and especially how you structure all the components within it. We do still
+expect you to have a working model at the end of the challenge and want to see
+how you evaluated its performance.
+You can access the data via this GCS URI:
+gs://gcs-dgc-ml-recruitment-dataset/housing_data.csv
+
+Task
+You are free to use any tools you are comfortable with, but we do ask that you use
+Google Cloud if you deploy anything on cloud. You are free to use any
+programming language you prefer working in and that best shows your abilities.
+Please keep in mind that you have a limited budget of 50€ to use on Google
+Cloud resources.
